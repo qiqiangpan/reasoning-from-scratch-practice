@@ -1,3 +1,9 @@
+
+# Other temporary files
+qwen3/
+qwen3-0.6B-base.pth
+tokenizer-base.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
